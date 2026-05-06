@@ -1,3 +1,4 @@
+import Navigation from "./components/Navigation";
 import "./globals.css"
 
 export default function RootLayout({ children }) {
@@ -5,7 +6,11 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
     >
-      <body>{children}</body>
+      <body>
+        <Navigation/>
+        {children}
+        
+        </body>
     </html>
   );
 }
