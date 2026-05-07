@@ -1,6 +1,6 @@
 
 export default function Home() {
   return (
-    <h1>Welome to Nextjs!</h1>
+    <h1>Welome to Users Home Pages</h1>
   );
 }
